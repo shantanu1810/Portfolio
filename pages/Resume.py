@@ -58,7 +58,7 @@ try:
         download=st.download_button(
             label="Download Resume",
             data=file,
-            file_name="My_Resume.pdf",
+            file_name="Shantanu_Pramanik_Resume.pdf",
             mime="application/pdf"
         )
     if download:
