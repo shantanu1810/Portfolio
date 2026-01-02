@@ -54,15 +54,16 @@ with col3:
 st.title("My Resume")
 st.write("##### You can download my resume from here.")
 try:
-    with open("Shantanu_Pramanik_Resume.pdf", "rb") as file:
+    with open("Shantanu_pramanik_resume.pdf", "rb") as file:
         download=st.download_button(
             label="Download Resume",
             data=file,
-            file_name="Shantanu_Pramanik_Resume.pdf",
+            file_name="Shantanu_pramanik_resume.pdf",
             mime="application/pdf"
         )
     if download:
         st.success("Resume Download Successfully")
 except FileNotFoundError:
     st.error("Some Error Occurs")
+
 
